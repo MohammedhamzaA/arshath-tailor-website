@@ -1,0 +1,6 @@
+{
+  "name": "ARSHATH TAILOR",
+  "description": "Custom tailoring, shirt and pant stitching, precision measurements, and clothing alterations by Arshath Tailor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
